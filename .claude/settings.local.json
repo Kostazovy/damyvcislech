@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -o hero.jpg \"https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1600&q=80\")",
+      "Bash(curl -sL -o about.jpg \"https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=1200&q=80\")",
+      "Bash(curl -sL -o team1.jpg \"https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=600&q=80\")",
+      "Bash(curl -sL -o team2.jpg \"https://images.unsplash.com/photo-1580489944761-15a19d654956?w=600&q=80\")",
+      "Bash(curl -sL -o team3.jpg \"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&q=80\")",
+      "Bash(docker compose *)",
+      "Bash(curl -s -o /dev/null -w \"index: %{http_code}\\\\n\" http://localhost:8080/)",
+      "Bash(curl -s -o /dev/null -w \"css: %{http_code}\\\\n\" http://localhost:8080/css/style.css)",
+      "Bash(curl -s -o /dev/null -w \"js: %{http_code}\\\\n\" http://localhost:8080/js/main.js)",
+      "Bash(curl -s -o /dev/null -w \"hero.jpg: %{http_code}\\\\n\" http://localhost:8080/images/hero.jpg)",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git --version)",
+      "Bash(brew install *)",
+      "mcp__8790eb5b-a298-4de1-91b5-0b677925e8c9__create_file",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git commit -m 'Statický web Dámy v číslech — úvodní verze *)"
+    ]
+  }
+}
