@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dámy v číslech — účetnictví, mzdy a daně</title>
+  <meta name="description" content="Dámy v číslech — profesionální vedení účetnictví, mzdové agendy a daňové poradenství. Tři zkušené účetní, na které se můžete spolehnout.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>♛</text></svg>">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">Dv&#268;</span>
+        <span class="logo__text">Dámy v&nbsp;číslech</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#sluzby">Služby</a>
+        <a href="#o-nas">O nás</a>
+        <a href="#tym">Náš tým</a>
+        <a href="#cenik">Ceník</a>
+        <a href="#kontakt" class="nav__cta">Kontakt</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Otevřít menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow">Účetnictví · Mzdy · Daně</p>
+          <h1>Vaše čísla v&nbsp;dobrých rukou</h1>
+          <p class="hero__lead">
+            Jsme tři kamarádky a&nbsp;zkušené účetní. Postaráme se o&nbsp;vaše účetnictví,
+            mzdy i&nbsp;daně — spolehlivě, srozumitelně a&nbsp;s&nbsp;úsměvem, abyste se mohli
+            věnovat svému podnikání.
+          </p>
+          <div class="hero__actions">
+            <a href="#kontakt" class="btn btn--primary">Nezávazná konzultace</a>
+            <a href="#sluzby" class="btn btn--ghost">Naše služby</a>
+          </div>
+        </div>
+        <div class="hero__image">
+          <img src="images/hero.jpg" alt="Účetní pracující s kalkulačkou a dokumenty" loading="eager">
+          <div class="hero__badge">
+            <strong>15+</strong>
+            <span>let zkušeností</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLUŽBY -->
+    <section class="section section--cream" id="sluzby">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Co pro vás uděláme</p>
+          <h2>Naše služby</h2>
+          <p class="section__lead">Kompletní servis pro živnostníky, malé a&nbsp;střední firmy.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z"/><path d="M8 4v16M4 9h16"/></svg>
+            </div>
+            <h3>Vedení účetnictví</h3>
+            <p>Podvojné účetnictví i&nbsp;daňová evidence. Průběžné zpracování dokladů, závěrky a&nbsp;reporting, na který se dá spolehnout.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Mzdy a&nbsp;personalistika</h3>
+            <p>Kompletní mzdová agenda — výplaty, odvody, přihlášky a&nbsp;odhlášky zaměstnanců, komunikace s&nbsp;úřady.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 15l2 2 4-4"/></svg>
+            </div>
+            <h3>Daňová přiznání</h3>
+            <p>DPH, daň z&nbsp;příjmů, silniční daň i&nbsp;přiznání pro fyzické osoby. Hlídáme termíny za vás.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            </div>
+            <h3>Poradenství</h3>
+            <p>Pomůžeme s&nbsp;rozjezdem podnikání, optimalizací daní i&nbsp;nastavením procesů. Vysvětlíme vše lidsky, bez ptydepe.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg>
+            </div>
+            <h3>Reporting a&nbsp;výkazy</h3>
+            <p>Přehledné měsíční reporty, cash flow a&nbsp;podklady pro banky či investory. Vždy víte, jak na tom jste.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3>Zastupování na&nbsp;úřadech</h3>
+            <p>Finanční úřad, správa sociálního zabezpečení, zdravotní pojišťovny i&nbsp;kontroly — jednáme za vás.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- O NÁS -->
+    <section class="section" id="o-nas">
+      <div class="container split">
+        <div class="split__image">
+          <img src="images/about.jpg" alt="Tým při společné práci v kanceláři" loading="lazy">
+        </div>
+        <div class="split__content">
+          <p class="eyebrow">Kdo jsme</p>
+          <h2>Tři kamarádky, jedna vášeň — čísla</h2>
+          <p>
+            Známe se přes patnáct let a&nbsp;účetnictví nás spojilo už na&nbsp;škole.
+            Po letech praxe ve velkých firmách jsme se rozhodly, že to umíme dělat
+            lépe — osobně, srozumitelně a&nbsp;bez zbytečné byrokracie.
+          </p>
+          <p>
+            Věříme, že účetní nemá být jen „zpracovatelka dokladů“, ale partnerka,
+            která vám kryje záda a&nbsp;pomáhá růst.
+          </p>
+          <ul class="checklist">
+            <li>Osobní přístup — znáte nás jménem a&nbsp;my známe vaše podnikání</li>
+            <li>Digitální zpracování dokladů, žádné krabice od&nbsp;bot</li>
+            <li>Hlídáme termíny a&nbsp;upozorníme vás dřív, než bude pozdě</li>
+            <li>Pojištění odpovědnosti za škodu</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container stats">
+        <div class="stat"><strong>120+</strong><span>spokojených klientů</span></div>
+        <div class="stat"><strong>15+</strong><span>let praxe</span></div>
+        <div class="stat"><strong>3&nbsp;500+</strong><span>zpracovaných přiznání</span></div>
+        <div class="stat"><strong>100&nbsp;%</strong><span>termínů dodrženo</span></div>
+      </div>
+    </section>
+
+    <!-- TÝM -->
+    <section class="section section--cream" id="tym">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Poznejte nás</p>
+          <h2>Náš tým</h2>
+        </div>
+        <div class="team">
+          <article class="member">
+            <div class="member__photo"><img src="images/team1.jpg" alt="Portrét — Jana" loading="lazy"></div>
+            <h3>Ing. Jana Nováková</h3>
+            <p class="member__role">Účetnictví &amp; závěrky</p>
+            <p>Specialistka na podvojné účetnictví a&nbsp;účetní závěrky. Miluje, když sedí každá koruna.</p>
+          </article>
+          <article class="member">
+            <div class="member__photo"><img src="images/team2.jpg" alt="Portrét — Petra" loading="lazy"></div>
+            <h3>Ing. Petra Svobodová</h3>
+            <p class="member__role">Daně &amp; poradenství</p>
+            <p>Daňová přiznání a&nbsp;optimalizace. Umí vysvětlit daně tak, že jim porozumíte i&nbsp;vy.</p>
+          </article>
+          <article class="member">
+            <div class="member__photo"><img src="images/team3.jpg" alt="Portrét — Lucie" loading="lazy"></div>
+            <h3>Bc. Lucie Dvořáková</h3>
+            <p class="member__role">Mzdy &amp; personalistika</p>
+            <p>Mzdová agenda od&nbsp;A&nbsp;do&nbsp;Z. Vaši zaměstnanci dostanou výplatu vždy včas a&nbsp;správně.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CENÍK -->
+    <section class="section" id="cenik">
+      <div class="container">
+        <div class="section__head">
+          <p class="eyebrow">Transparentně</p>
+          <h2>Orientační ceník</h2>
+          <p class="section__lead">Finální cenu vždy stanovíme individuálně podle rozsahu agendy.</p>
+        </div>
+        <div class="pricing">
+          <article class="price-card">
+            <h3>Živnostník</h3>
+            <p class="price-card__price">od&nbsp;1&nbsp;500&nbsp;Kč<span>/měsíc</span></p>
+            <ul>
+              <li>Daňová evidence</li>
+              <li>Přiznání k&nbsp;dani z&nbsp;příjmů</li>
+              <li>Přehledy pro ČSSZ a&nbsp;pojišťovnu</li>
+              <li>E-mailová podpora</li>
+            </ul>
+            <a href="#kontakt" class="btn btn--ghost">Chci nabídku</a>
+          </article>
+          <article class="price-card price-card--featured">
+            <p class="price-card__tag">Nejoblíbenější</p>
+            <h3>Malá firma</h3>
+            <p class="price-card__price">od&nbsp;4&nbsp;500&nbsp;Kč<span>/měsíc</span></p>
+            <ul>
+              <li>Podvojné účetnictví</li>
+              <li>Přiznání k&nbsp;DPH a&nbsp;kontrolní hlášení</li>
+              <li>Mzdy do&nbsp;5&nbsp;zaměstnanců</li>
+              <li>Měsíční reporting</li>
+              <li>Telefonická podpora</li>
+            </ul>
+            <a href="#kontakt" class="btn btn--primary">Chci nabídku</a>
+          </article>
+          <article class="price-card">
+            <h3>Střední firma</h3>
+            <p class="price-card__price">individuálně</p>
+            <ul>
+              <li>Kompletní účetní servis</li>
+              <li>Neomezená mzdová agenda</li>
+              <li>Zastupování při kontrolách</li>
+              <li>Dedikovaná účetní</li>
+            </ul>
+            <a href="#kontakt" class="btn btn--ghost">Chci nabídku</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="section section--bordeaux" id="kontakt">
+      <div class="container split split--contact">
+        <div class="split__content">
+          <p class="eyebrow eyebrow--light">Ozvěte se nám</p>
+          <h2>Kontakt</h2>
+          <p>Napište nám, s&nbsp;čím potřebujete pomoci — ozveme se do&nbsp;24&nbsp;hodin a&nbsp;první konzultace je zdarma.</p>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
+              <a href="mailto:info@damyvcislech.cz">info@damyvcislech.cz</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <a href="tel:+420777123456">+420 777 123 456</a>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>Vodičkova 12, 110 00 Praha 1</span>
+            </li>
+          </ul>
+        </div>
+        <div class="split__content">
+          <!-- Pro produkci: nastavte action na endpoint Formspree/Formsubmit a odeberte JS fallback -->
+          <form class="form" id="contactForm" novalidate>
+            <div class="form__row">
+              <label>
+                Jméno a&nbsp;příjmení *
+                <input type="text" name="name" required autocomplete="name" placeholder="Jan Novák">
+              </label>
+              <label>
+                E-mail *
+                <input type="email" name="email" required autocomplete="email" placeholder="jan@firma.cz">
+              </label>
+            </div>
+            <div class="form__row">
+              <label>
+                Telefon
+                <input type="tel" name="phone" autocomplete="tel" placeholder="+420 …">
+              </label>
+              <label>
+                Mám zájem o
+                <select name="service">
+                  <option value="ucetnictvi">Vedení účetnictví</option>
+                  <option value="mzdy">Mzdy a personalistiku</option>
+                  <option value="dane">Daňová přiznání</option>
+                  <option value="poradenstvi">Poradenství</option>
+                  <option value="jine">Něco jiného</option>
+                </select>
+              </label>
+            </div>
+            <label>
+              Zpráva *
+              <textarea name="message" rows="5" required placeholder="Popište nám stručně, s čím potřebujete pomoci…"></textarea>
+            </label>
+            <label class="form__consent">
+              <input type="checkbox" name="consent" required>
+              <span>Souhlasím se zpracováním osobních údajů za&nbsp;účelem vyřízení poptávky. *</span>
+            </label>
+            <button type="submit" class="btn btn--light">Odeslat zprávu</button>
+            <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© 2026 Dámy v&nbsp;číslech s.r.o. · IČO 12345678 · damyvcislech.cz</p>
+      <a href="#top">Zpět nahoru ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
